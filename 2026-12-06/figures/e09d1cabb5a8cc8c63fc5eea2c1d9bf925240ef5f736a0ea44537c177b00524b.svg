@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 248" role="img"><style>text{font:16px sans-serif;fill:#122d38}.big{font:bold 20px sans-serif}.minor{font:15px sans-serif}</style><rect width="360" height="248" rx="12" fill="#edf5f2"/><title>準決勝の累計ゲーム数</title>
+<text x="16" y="29" class="big">6対6から、女子複で2ゲーム</text>
+<text x="16" y="58">累計ゲーム　●日本　◆韓国</text>
+<path d="M49 176H317 M49 127H317 M49 78H317" stroke="#c0cbc7"/>
+<text x="22" y="180">0</text><text x="22" y="130">4</text><text x="22" y="84">8</text>
+<path d="M67 164L123 139L179 115L235 103L305 78" fill="none" stroke="#12626d" stroke-width="3"/>
+<path d="M67 152L123 139L179 127L235 103L305 103" fill="none" stroke="#a55e34" stroke-width="3" stroke-dasharray="5 4"/>
+<g fill="#a55e34"><path d="M67 147l5 5-5 5-5-5zM123 134l5 5-5 5-5-5zM179 122l5 5-5 5-5-5zM235 98l5 5-5 5-5-5zM305 98l5 5-5 5-5-5z"/></g>
+<g fill="#12626d"><circle cx="67" cy="164" r="3"/><circle cx="123" cy="139" r="3"/><circle cx="179" cy="115" r="3"/><circle cx="235" cy="103" r="3"/><circle cx="305" cy="78" r="4"/></g>
+<text x="47" y="201">混合複</text><text x="102" y="224">男子単</text><text x="158" y="201">女子単</text><text x="213" y="224">男子複</text><text x="282" y="201">女子複</text>
+<text x="296" y="69">8</text><text x="313" y="109">6</text></svg>

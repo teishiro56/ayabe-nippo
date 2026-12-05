@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img"><style>text{font:16px sans-serif;fill:#122d38}.big{font:bold 20px sans-serif}.minor{font:15px sans-serif}</style><rect width="360" height="250" rx="12" fill="#edf5f2"/><title>海岸の堤防と低地の模式図</title>
+<text x="16" y="30" class="big">海側の波を受け止める</text>
+<path d="M0 171 Q17 148 33 171 T65 171 T97 171 T129 171 V230 H0Z" fill="#8dc2d9"/>
+<path d="M124 230 L156 125 H180 L204 181 H360 V230Z" fill="#aab596" stroke="#526454" stroke-width="2"/>
+<rect x="233" y="148" width="28" height="33" fill="#edb986"/><path d="M228 150l19-19 19 19Z" fill="#aa5243"/>
+<rect x="289" y="143" width="34" height="38" fill="#efd492"/><path d="M284 145l22-20 22 20Z" fill="#806635"/>
+<path d="M58 132h72l-12-8m12 8l-12 8" fill="none" stroke="#23658a" stroke-width="2"/>
+<text x="19" y="115">津波・高潮</text><text x="144" y="108">堤防</text><text x="215" y="205">沿岸低地 1〜2m</text>
+<text x="16" y="242" class="minor">地形・堤防の寸法は模式図。資料：外務省</text></svg>

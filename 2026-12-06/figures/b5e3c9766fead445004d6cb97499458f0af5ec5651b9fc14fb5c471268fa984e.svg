@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 242" role="img"><style>text{font:16px sans-serif;fill:#122d38}.big{font:bold 20px sans-serif}.minor{font:15px sans-serif}</style><rect width="360" height="242" rx="12" fill="#edf5f2"/><title>野生動物の通り道と高速道路</title>
+<text x="16" y="30" class="big">地面をつなぐ橋、車は下</text>
+<path d="M0 95Q60 80 112 126V206H0Z M248 126Q300 80 360 95V206H248Z" fill="#8ca784"/>
+<rect x="111" y="143" width="139" height="63" fill="#d1d7da"/><path d="M115 175h135" stroke="#798995" stroke-width="2" stroke-dasharray="9 5"/>
+<path d="M76 110 Q180 79 286 110 L286 133 Q183 98 76 133Z" fill="#52734e" stroke="#355840" stroke-width="2"/>
+<path d="M105 87H253l-10-6m10 6l-10 6" stroke="#3b633c" stroke-width="2" fill="none"/>
+<rect x="144" y="151" width="33" height="12" rx="4" fill="#416680"/><rect x="197" y="188" width="35" height="11" rx="4" fill="#8b4b3d"/>
+<text x="125" y="72">野生動物が移動</text><text x="130" y="229">高速道路101号</text>
+<text x="26" y="159">保護地</text><text x="276" y="159">保護地</text></svg>
