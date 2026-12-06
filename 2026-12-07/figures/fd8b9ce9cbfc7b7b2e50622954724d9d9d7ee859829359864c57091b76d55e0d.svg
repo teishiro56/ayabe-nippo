@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 268" role="img"><style>text{font:16px "Noto Sans CJK JP",sans-serif;fill:#122d38}.big{font:bold 20px "Noto Sans CJK JP",sans-serif}.minor{font:15px "Noto Sans CJK JP",sans-serif}</style><rect width="360" height="268" rx="12" fill="#edf5f2"/><title>新規データセンターの計画容量</title>
+<text x="18" y="32" class="big">新規拠点のIT向け容量</text>
+<text x="18" y="58">棒は発表された下限・第1期</text>
+<text x="18" y="91">大阪</text><rect x="90" y="73" width="49" height="24" fill="#497887"/><text x="150" y="92">130 MW超</text>
+<text x="18" y="135">首都圏</text><rect x="90" y="118" width="135" height="24" fill="#497887"/><text x="234" y="137">360 MW超</text>
+<text x="18" y="181">地方</text><rect x="90" y="163" width="150" height="24" fill="#527958"/><text x="250" y="181">400 MW</text>
+<path d="M90 202H240 M90 197v10 M165 197v10 M240 197v10" stroke="#52666b" fill="none"/>
+<text x="87" y="225">0</text><text x="150" y="225">200</text><text x="220" y="225">400</text>
+<text x="18" y="251" class="minor">地方は第1期。資料：AirTrunk</text></svg>

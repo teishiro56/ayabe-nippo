@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 267" role="img"><style>text{font:16px "Noto Sans CJK JP",sans-serif;fill:#122d38}.big{font:bold 20px "Noto Sans CJK JP",sans-serif}.minor{font:15px "Noto Sans CJK JP",sans-serif}</style><rect width="360" height="267" rx="12" fill="#edf5f2"/><title>クロマグロの大きさ別漁獲枠の変化</title>
+<text x="18" y="32" class="big">大きさ別に枠を動かす</text>
+<text x="18" y="58">変更前の各枠を100とした指数</text>
+<text x="18" y="93">大型（30 kg以上）</text>
+<text x="18" y="151">小型（30 kg未満）</text>
+<rect x="24" y="101" width="260" height="23" fill="#447586"/><text x="292" y="119">125</text>
+<rect x="24" y="159" width="195.52" height="23" fill="#98613e"/><text x="191" y="177" style="fill:white;font-weight:bold">94</text>
+<path d="M232 95v102 M24 204H284 M24 200v8 M128 200v8 M232 200v8" stroke="#53676a" stroke-dasharray="4 3" fill="none"/>
+<text x="21" y="229">0</text><text x="118" y="229">50</text><text x="216" y="229">100</text>
+<text x="18" y="253" class="minor">元の枠のトン数は別。資料：水産庁</text></svg>

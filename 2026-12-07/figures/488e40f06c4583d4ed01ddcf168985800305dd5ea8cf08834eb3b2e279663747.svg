@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 272" role="img"><style>text{font:16px "Noto Sans CJK JP",sans-serif;fill:#122d38}.big{font:bold 20px "Noto Sans CJK JP",sans-serif}.minor{font:15px "Noto Sans CJK JP",sans-serif}</style><rect width="360" height="272" rx="12" fill="#edf5f2"/><title>筋組織を並べ重ねて引く力を合わせる</title>
+<text x="18" y="32" class="big">6本を並べ、5層を重ねる</text>
+<text x="18" y="62">同じ向きに縮む筋組織</text>
+<g stroke="#397b70" stroke-width="8" stroke-linecap="round">
+<path d="M32 85h113 M32 103h113 M32 121h113 M32 139h113 M32 157h113 M32 175h113"/>
+</g>
+<path d="M24 78v104 M155 78v104 M155 130h34m-10-8 10 8-10 8" fill="none" stroke="#284d52" stroke-width="2"/>
+<g fill="#86a69d" stroke="#375c54" stroke-width="1.4">
+<path d="M209 171l61-9 51 8-61 10z"/><path d="M209 155l61-9 51 8-61 10z"/><path d="M209 139l61-9 51 8-61 10z"/><path d="M209 123l61-9 51 8-61 10z"/><path d="M209 107l61-9 51 8-61 10z"/>
+</g>
+<text x="32" y="207">1層に6本</text><text x="214" y="207">5層で30本</text>
+<text x="18" y="236">全体で約55ミリニュートン</text>
+<text x="18" y="258" class="minor">配置の模式図。資料：JST・東京大学</text></svg>
